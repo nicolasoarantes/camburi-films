@@ -1,0 +1,60 @@
+:root {
+  /* Cores Principais - Dark Premium */
+  --color-primary: #0A0A0A;
+  --color-surface: #141414;
+  --color-surface-2: #1C1C1C;
+  --color-surface-3: #242424;
+  --color-accent: #FF6B1A;
+  --color-accent-hover: #E55A0F;
+  --color-accent-light: rgba(255, 107, 26, 0.12);
+  --color-accent-glow: rgba(255, 107, 26, 0.2);
+  --color-background: #0A0A0A;
+  --color-background-light: #F7F7F7;
+
+  /* Escala de Cinza */
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+
+  /* Funcionais */
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1dba57;
+  --color-instagram: #E1306C;
+
+  /* Textos */
+  --color-text-dark: #0A0A0A;
+  --color-text-light: #F5F5F5;
+  --color-text-muted: #8B8B8B;
+  --color-text-muted-dark: #6B7280;
+
+  /* Tipografia */
+  --font-family-display: 'Bebas Neue', sans-serif;
+  --font-family-headings: 'Montserrat', sans-serif;
+  --font-family-body: 'Inter', sans-serif;
+
+  /* Espaçamentos */
+  --max-width-container: 1280px;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+  --spacing-2xl: 9rem;
+
+  /* Efeitos */
+  --transition-fast: 0.22s ease-in-out;
+  --transition-normal: 0.45s ease-out;
+  --transition-slow: 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-sm: 0 4px 6px rgba(0,0,0,0.2);
+  --shadow-md: 0 10px 30px rgba(0,0,0,0.3);
+  --shadow-lg: 0 20px 50px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 40px rgba(255,107,26,0.2);
+  --border-radius: 4px;
+  --border-radius-lg: 10px;
+}

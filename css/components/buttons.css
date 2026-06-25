@@ -1,0 +1,171 @@
+/* ============================================
+   BUTTONS — Camburi Films
+   ============================================ */
+
+.cf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-family: var(--font-family-headings);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: 2px solid transparent;
+  white-space: nowrap;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.cf-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.08);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.cf-btn:hover::after { opacity: 1; }
+
+/* Primary — Orange */
+.cf-btn--primary {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(255,107,26,0.3);
+}
+
+.cf-btn--primary:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  box-shadow: 0 6px 28px rgba(255,107,26,0.45);
+  transform: translateY(-2px);
+}
+
+/* Secondary — Outline */
+.cf-btn--outline {
+  background: transparent;
+  color: var(--color-text-light);
+  border-color: rgba(255,255,255,0.25);
+}
+
+.cf-btn--outline:hover {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,255,255,0.5);
+  transform: translateY(-2px);
+}
+
+/* Outline Orange */
+.cf-btn--outline-accent {
+  background: transparent;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.cf-btn--outline-accent:hover {
+  background: var(--color-accent-light);
+  box-shadow: 0 4px 20px rgba(255,107,26,0.2);
+  transform: translateY(-2px);
+}
+
+/* WhatsApp Button */
+.cf-btn--whatsapp {
+  background: var(--color-whatsapp);
+  color: #fff;
+  border-color: var(--color-whatsapp);
+  font-size: 0.95rem;
+  padding: 1rem 2.25rem;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+}
+
+.cf-btn--whatsapp:hover {
+  background: var(--color-whatsapp-hover);
+  border-color: var(--color-whatsapp-hover);
+  box-shadow: 0 6px 30px rgba(37,211,102,0.45);
+  transform: translateY(-2px);
+}
+
+/* Large variant */
+.cf-btn--lg {
+  padding: 1.1rem 2.5rem;
+  font-size: 1rem;
+}
+
+/* Small variant */
+.cf-btn--sm {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.8rem;
+}
+
+/* WhatsApp floating button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 999;
+  width: 60px;
+  height: 60px;
+  background: var(--color-whatsapp);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.whatsapp-float:hover {
+  background: var(--color-whatsapp-hover);
+  transform: scale(1.1);
+  box-shadow: 0 6px 30px rgba(37,211,102,0.55);
+}
+
+.whatsapp-float__tooltip {
+  position: absolute;
+  right: 70px;
+  background: #1C1C1C;
+  color: #fff;
+  font-family: var(--font-family-headings);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  opacity: 0;
+  transform: translateX(8px);
+  transition: all var(--transition-fast);
+  pointer-events: none;
+  border: 1px solid var(--color-surface-3);
+}
+
+.whatsapp-float__tooltip::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -6px;
+  transform: translateY(-50%);
+  border: 6px solid transparent;
+  border-left-color: #1C1C1C;
+  border-right: 0;
+}
+
+.whatsapp-float:hover .whatsapp-float__tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (max-width: 480px) {
+  .whatsapp-float {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 54px;
+    height: 54px;
+  }
+}
